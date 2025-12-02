@@ -92,8 +92,7 @@ class CalculatorViewModel: ObservableObject {
         currentOperation = nil
         isTypingNumber = false
     }
-    
-    // MARK: - Helpers
+
     
     private func compute(_ a: Double, _ b: Double, using op: Operation) -> Double {
         switch op {
