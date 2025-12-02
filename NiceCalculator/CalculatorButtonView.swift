@@ -20,8 +20,8 @@ struct CalculatorButtonView: View {
                 Text(button.rawValue)
                     .font(.system(size: 32))
                     .frame(width: 70, height: 70)
-                    .foregroundColor(button.foregroundColor)
-                    .background(button.backgroundColor)
+                    //.foregroundColor(button.foregroundColor)
+                    //.background(button.backgroundColor)
                     .cornerRadius(35)
                     .frame(maxWidth: .infinity, alignment: .leading) // keep left alignment within geometry
             }

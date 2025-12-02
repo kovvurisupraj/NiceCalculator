@@ -41,7 +41,7 @@ enum CalcButton: String {
         }
     }
     
-    var backgroundColor: Color {
+    /*var backgroundColor: Color {
         switch self {
         case .add, .subtract, .multiply, .divide, .equal:
             return Color.orange
@@ -59,5 +59,5 @@ enum CalcButton: String {
         default:
             return .white
         }
-    }
+    }*/
 }
