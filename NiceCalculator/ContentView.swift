@@ -56,7 +56,7 @@ struct ContentView: View {
         }
     }
     
-    // What happens when a button is tapped
+    //button is tapped
     private func handleTap(_ button: CalcButton) {
         switch button {
         case .zero, .one, .two, .three, .four,
